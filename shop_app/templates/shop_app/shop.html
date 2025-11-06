@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block head %}
+    <link rel="stylesheet" href="{% static 'shop_app/css/shop.css' %}">
+{% endblock head %}
+
+
+{% block content %}
+    <h1>smth</h1>
+    {% for product in products %}
+        <h2>{{ product.name }}</h2>
+        <p>Price: {{ product.price }}</p>
+        {% if product.in_stock %}
+            <p class="in_stock">In stock</p>
+        {% else %}
+            <p class="out_of_stock">Out of stock</p>
+        {% endif %}
+    {% endfor %}
+
+{% endblock content %}

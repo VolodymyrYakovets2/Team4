@@ -1,0 +1,7 @@
+.in_stock {
+    color: green;
+}
+
+.out_of_stock {
+    color: red;
+}
